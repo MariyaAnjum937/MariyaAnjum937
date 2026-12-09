@@ -5,6 +5,7 @@
 <img src="./assets/Itaewonclass.jpg" width="230" alt="The villain era" />
 <br/>
 
+###  sike----thats not me, thats my energy.
 ###  SHE'S NOT HERE TO PLAY SMALL.
 
 
