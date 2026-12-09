@@ -9,16 +9,10 @@
 ###  SHE'S NOT HERE TO PLAY SMALL.
 
 
-
 <img src="https://komarev.com/ghpvc/?username=MariyaAnjum937&label=STALKERS&color=9B59B6&style=for-the-badge" alt="Profile views" />
 
 <br/>
 
-
-
-
-
-**AI/ML ENGINEER IN THE MAKING.**
 
 *Sweet enough to dream. Ruthless enough to execute.*
 
