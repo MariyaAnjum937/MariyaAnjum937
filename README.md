@@ -8,13 +8,13 @@
 
 *“I wasn't born to fit into the system. I was born to understand it, challenge it, and build something better.”*
 
-**— MARIYA ANJUM 🖤**
+
 
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=24&duration=2500&pause=700&color=DA70D6&center=true&vCenter=true&width=700&lines=Mariya+Anjum+%F0%9F%96%A4;Brains%2C+ambition+%26+a+little+chaos.;Not+here+to+play+small.;Building+things+that+actually+matter." />
 
-# 𝑴𝑨𝑹𝑰𝒀𝑨 𝑨𝑵𝑱𝑼𝑴 🥀
+# 𝑴𝑨𝑹𝑰𝒀𝑨 𝑨𝑵𝑱𝑼𝑴 
 
 **AI/ML ENGINEER IN THE MAKING.**
 
@@ -28,7 +28,7 @@
 
 ---
 
-### 🥀 01. THE GIRL BEHIND THE CODE
+###  01. THE GIRL BEHIND THE CODE
 
 ```js
 const mariya = {
