@@ -1,91 +1,25 @@
- <div align="center">
+<div align="center">
 
-<img src="./assets/editorial-header.svg" width="100%" alt="Mariya Anjum | Engineering and Intelligence" />
+ <img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=24&duration=2500&pause=700&color=DA70D6&center=true&vCenter=true&width=700&lines=Mariya+Anjum+%F0%9F%96%A4;Brains%2C+ambition+%26+a+little+chaos.;Not+here+to+play+small.;Building+things+that+actually+matter." />
+
+<img src="./assets/Itaewonclass.jpg" width="230" alt="The villain era" />
+<br/>
+
+###  sike----thats not me, thats my energy.
+###  SHE'S NOT HERE TO PLAY SMALL.
+
+
+<img src="https://komarev.com/ghpvc/?username=MariyaAnjum937&label=STALKERS&color=9B59B6&style=for-the-badge" alt="Profile views" />
 
 <br/>
 
-**COMPUTER SCIENCE · ARTIFICIAL INTELLIGENCE · ENGINEERING**
 
-Building at the intersection of intelligent systems and software engineering.
+*Sweet enough to dream. Ruthless enough to execute.*
 
-[GitHub](https://github.com/MariyaAnjum937) · [LinkedIn](https://www.linkedin.com/in/mariya-anjum-ba35b2370/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-9B59B6?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mariya-anjum-ba35b2370/)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-BA8B35?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/MariyaAnjum/)
+[![Mail](https://img.shields.io/badge/EMAIL-8E4585?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
 </div>
 
 ---
-
-<div align="center">
-
-`01 — PROFILE` &nbsp; / &nbsp; `02 — SELECTED WORK` &nbsp; / &nbsp; `03 — CURRENT RESEARCH`
-
-</div>
-
-### 01 / A LITTLE ABOUT ME
-
-I'm Mariya, a Computer Science engineering student specializing in Artificial Intelligence and Machine Learning.
-
-I'm interested in more than making applications work. I want to understand the systems underneath them: how they're designed, how data moves, how intelligence is integrated, and how software holds up beyond a demo.
-
-Currently exploring:
-
-- Backend engineering and scalable application architecture.
-- AI/ML and intelligent application development.
-- Agentic systems and workflow automation.
-- Data structures, algorithms and computational thinking.
-
-### 02 / SELECTED WORK
-
-**01. PROOFOLIO**
-
-*Achievement management, built for academic ecosystems.*
-
-A platform for managing, verifying and showcasing student achievements and certificates, with separate student, faculty and administrator workflows.
-
-`NODE.JS` / `EXPRESS` / `MONGODB` / `JWT` / `IMAGEKIT` / `DOCKER`
-
-[VIEW PROJECT ↗](https://github.com/MariyaAnjum937/Proofolio)
-
-**02. DSA TRACKER**
-
-*Consistency, translated into code.*
-
-A personal workspace for tracking structured data structures and algorithms practice.
-
-`C++` / `PROBLEM SOLVING`
-
-[VIEW PROJECT ↗](https://github.com/MariyaAnjum937/DSA_Tracker)
-
-### 03 / THE TOOLKIT
-
-| Domain | Technologies |
-|---|---|
-| Languages | Python · C++ · JavaScript · C |
-| Backend | Node.js · Express.js · REST APIs |
-| Databases | MongoDB · Supabase |
-| AI / ML | TensorFlow · Keras · NumPy · Pandas |
-| Frontend | HTML · CSS · JavaScript · React |
-| Tools | Git · GitHub · VS Code · Postman |
-
-### 04 / CURRENTLY EXPLORING
-
-`01` — Backend systems and API architecture
-
-`02` — Agentic AI and automation
-
-`03` — Machine learning applications
-
-`04` — Algorithms and problem-solving patterns
-
----
-
-<div align="center">
-
-### A NOTE TO SELF
-
-*Learn the fundamentals. Question the abstractions. Build things that matter.*
-
-<br/>
-
-<sub>ENGINEER IN PROGRESS · HYDERABAD, INDIA</sub>
-
-</div>
