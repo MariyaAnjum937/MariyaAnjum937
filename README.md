@@ -19,7 +19,7 @@
 
 *Sweet enough to dream. Ruthless enough to execute.*
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-9B59B6?style=flat-square&logo=linkedin&logoColor=white)](YOUR_LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-9B59B6?style=flat-square&logo=linkedin&logoColor=white)](www.linkedin.com/in/mariya-anjum-ba35b2370)
 [![LeetCode](https://img.shields.io/badge/LEETCODE-BA8B35?style=flat-square&logo=leetcode&logoColor=white)](YOUR_LEETCODE)
 [![Mail](https://img.shields.io/badge/EMAIL-8E4585?style=flat-square&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
