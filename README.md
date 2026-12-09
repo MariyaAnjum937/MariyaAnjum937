@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="./assets/itaewonclass.jpg" width="230" alt="The villain era" />
+<img src="./assets/Itaewonclass.jpg" width="230" alt="The villain era" />
 <br/>
 
 ### 🥀 SHE'S NOT HERE TO PLAY SMALL.
