@@ -1,12 +1,23 @@
+ <div align="center">
 
-<div align="center">
+<img src="./assets/itaewonclass.jpg" width="230" alt="The villain era" />
+
+<br/>
+
+### 🥀 SHE'S NOT HERE TO PLAY SMALL.
+
+*“I wasn't born to fit into the system. I was born to understand it, challenge it, and build something better.”*
+
+**— MARIYA ANJUM 🖤**
+
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=24&duration=2500&pause=700&color=DA70D6&center=true&vCenter=true&width=700&lines=Mariya+Anjum+%F0%9F%96%A4;Brains%2C+ambition+%26+a+little+chaos.;Not+here+to+play+small.;Building+things+that+actually+matter." />
 
 # 𝑴𝑨𝑹𝑰𝒀𝑨 𝑨𝑵𝑱𝑼𝑴 🥀
 
 **AI/ML ENGINEER IN THE MAKING.**
-<br/>
+
 *Sweet enough to dream. Ruthless enough to execute.*
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-9B59B6?style=flat-square&logo=linkedin&logoColor=white)](YOUR_LINKEDIN)
@@ -23,21 +34,23 @@
 const mariya = {
     identity: "Engineer in progress",
     specialization: "AI & Machine Learning",
+
     weapons: ["Python", "C++", "JavaScript"],
+
     interests: [
         "Artificial Intelligence",
         "Backend Engineering",
         "Intelligent Systems",
         "Competitive Programming"
     ],
+
     mindset: "Ambitious. Curious. Unapologetic.",
     weakness: "Interesting problems and good coffee",
     status: "Under construction. Never underestimating."
 };
 ```
 
-I like building things, breaking things, figuring out why they broke,
-and occasionally questioning every life decision that led to a missing semicolon.
+I like building things, breaking things, figuring out why they broke, and occasionally questioning every life decision that led to a missing semicolon.
 
 Currently turning curiosity into engineering skills.
 
@@ -55,13 +68,17 @@ Currently turning curiosity into engineering skills.
 ### 👑 03. THINGS I'VE BUILT
 
 **01 / PROOFOLIO**
+
 > An achievement and certificate management platform.
+
 [Explore the project](https://github.com/MariyaAnjum937/Proofolio)
 
 **02 / LEAF DISEASE DETECTION**
+
 > Using deep learning to identify plant diseases.
 
 **03 / BANKLEDGER**
+
 > A banking ledger application built with Node.js and MongoDB.
 
 *Not everything starts perfect. Everything starts somewhere.*
@@ -77,11 +94,11 @@ Currently turning curiosity into engineering skills.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MariyaAnjum937&show_icons=true&theme=radical&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=MariyaAnjum937&show_icons=true&theme=radical&hide_border=true" width="48%" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MariyaAnjum937&layout=compact&theme=radical&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MariyaAnjum937&layout=compact&theme=radical&hide_border=true" width="48%" />
 
-![Streak](https://streak-stats.demolab.com?user=MariyaAnjum937&theme=radical&hide_border=true)
+<img src="https://streak-stats.demolab.com?user=MariyaAnjum937&theme=radical&hide_border=true" width="80%" />
 
 </div>
 
