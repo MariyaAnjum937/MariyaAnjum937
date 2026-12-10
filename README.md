@@ -7,10 +7,10 @@
 <br/>
 <div align="center">
 
-### 🥀 바보 같은 말에는 침묵으로 답한다.
+###  바보 같은 말에는 침묵으로 답한다.
 
 </div>
-###  SHE'S NOT HERE TO PLAY SMALL.
+###  Silence is my favourite response to stupidity.
 
 
 <img src="https://komarev.com/ghpvc/?username=MariyaAnjum937&label=STALKERS&color=9B59B6&style=for-the-badge" alt="Profile views" />
